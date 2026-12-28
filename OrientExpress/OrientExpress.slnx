@@ -1,1 +1,4 @@
-<Solution />
+<Solution>
+  <Project Path="Story.Engine/Story.Engine.csproj" Id="2ce6dc81-a3b5-4d49-b24f-4e5e956d0bcc" />
+  <Project Path="Story.Player/Story.Player.csproj" Id="a0e98cbd-77ac-47c9-a0fb-8e2092c2862f" />
+</Solution>
